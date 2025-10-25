@@ -55,7 +55,7 @@ const HealthCard = () => {
           medications: ''
         });
       } else {
-        setSubmitStatus({ type: 'error', message: 'Failed to create health card. Please try again.' });
+        setSubmitStatus({ type: 'error', message: 'Failed to create health card. Please try again.'});
       }
     } catch (error) {
       setSubmitStatus({ type: 'error', message: 'Network error. Please check your connection.' });

@@ -4,6 +4,7 @@ import './App.css'
 import Navbar from './components/Navbar'
 import Home from './components/Home'
 import HealthCard from './components/HealthCard'
+import ViewCard from './components/ViewCard'
 import { Route, Routes, BrowserRouter } from 'react-router-dom'
 
 function App() {
@@ -15,6 +16,7 @@ function App() {
      <Routes>
      <Route path='/' element={<Home/>}/>
      <Route path='/createcard' element={<HealthCard/>}/>
+     <Route path='/viewcard' element={<ViewCard/>}/>
      </Routes>
      
     </>
